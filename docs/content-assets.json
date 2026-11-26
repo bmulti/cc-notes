@@ -1,7 +1,5 @@
 {
-  "splash": "images/splash-cpc-framework-splash.webp",
-  "poster": "images/poster-gateway-controller-gateway-gateway-posterapp-1.webp",
+  "splash": "images/splash-cpc-notes-spash.webp",
   "logo": "images/logo-logo.png",
-  "favicon": "images/favicon-icon.png",
-  "poster:0": "images/poster-gateway-controller-gateway-gateway-posterapp-1.webp"
+  "favicon": "images/favicon-icon.png"
 }
